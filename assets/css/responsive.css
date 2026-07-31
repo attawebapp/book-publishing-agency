@@ -1,0 +1,2496 @@
+/* Responsve Styling */
+@media only screen and (min-width: 0px) and (max-width: 519px) {
+    header.header {
+        display: none;
+    }
+
+    .responsive_menu {
+        display: block;
+    }
+
+    .banner_cont h6 {
+        font-size: 17px;
+    }
+
+    .banner_cont h3 {
+        font-size: 30px;
+    }
+
+    .banner_cont p {
+        font-size: 13px;
+    }
+
+    .home_banner {
+        min-height: auto;
+        padding: 90px 0px 40px;
+    }
+
+    .home_banner::before {
+        top: 2%;
+        right: 0;
+        left: auto;
+    }
+
+    .banner_btn {
+        display: block;
+        text-align: -webkit-center;
+    }
+
+    .banner_btn .s_btn {
+        margin-bottom: 10px;
+    }
+
+    .banner_cont {
+        margin-bottom: 50px;
+    }
+
+    .form_title h3 {
+        font-size: 29px;
+    }
+
+    .baner_form {
+        padding: 28px 23px;
+    }
+
+    .banner_img_item {
+        width: 167px;
+    }
+
+    .banner_tab_title h3 {
+        width: auto;
+        font-size: 32px;
+    }
+
+    .banner_tabs .nav {
+        gap: 10px;
+    }
+
+    .banner_tabs .nav-pills .nav-link {
+        font-size: 11px;
+        font-weight: 400;
+        padding: 7px 21px;
+    }
+
+    .banner_para p {
+        font-size: 13px;
+    }
+
+    .banner_para {
+        width: 97%;
+        margin-top: 10px;
+    }
+
+    .banner_tabs .nav::before {
+        right: 0%;
+        top: -241%;
+    }
+
+    .innovative {
+        padding: 20px 0px;
+    }
+
+    .section_title h3 {
+        font-size: 28px;
+    }
+
+    .section_title h6 {
+        font-size: 15px;
+    }
+
+    .section_title p {
+        font-size: 13px;
+    }
+
+    .innovative::after {
+        top: -30px;
+        left: 20px;
+    }
+
+    .innovative_card {
+        padding: 20px 21px;
+        margin-bottom: 0px;
+    }
+
+    .innovative_card h4 {
+        width: auto;
+        font-size: 21px;
+    }
+
+    .innovative_card p {
+        font-size: 13px;
+    }
+
+    .line_center::before {
+        display: none;
+    }
+
+    .inv_maincard:before {
+        display: none;
+    }
+
+    .inv_maincard {
+        border: 1px solid var(--c1);
+        margin-bottom: 8px;
+    }
+
+    .themebtn {
+        font-size: 13px;
+        padding: 10px 26px;
+    }
+
+    .s_btn::before {
+        border: 2px solid #000;
+    }
+
+    .book_title h3 {
+        font-size: 31px;
+    }
+
+    .book_title h5 {
+        font-size: 15px;
+    }
+
+    .book_img {
+        width: 84%;
+        height: auto;
+        position: relative;
+        transform: none;
+        top: auto;
+        right: auto;
+        margin: 0 auto;
+    }
+
+    .book_service {
+        width: 100%;
+    }
+
+    .book_cont span {
+        top: -5px;
+    }
+
+    .book_cont h4 {
+        margin-bottom: 4px;
+    }
+
+    .book_cont p {
+        font-size: 11px;
+    }
+
+    .book_img:after {
+        width: 107%;
+        height: 107%;
+    }
+
+    .our_books .banner_btn {
+        margin-top: 0;
+        margin-bottom: 50px;
+    }
+
+    section.our_pricing {
+        padding: 40px 0px;
+    }
+
+    .our_books:before {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .join_top h3 {
+        font-size: 50px;
+        margin-top: 20px;
+    }
+
+    .join_top h4 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+
+    .top_div h3 {
+        font-size: 19px;
+    }
+
+    .top_div p {
+        font-size: 12px;
+        width: auto;
+    }
+
+    .member_main h4 {
+        font-size: 27px;
+    }
+
+    .member_main {
+        padding: 20px 17px;
+        width: auto;
+        margin-top: 10px;
+    }
+
+    .member_main .nav-pills .nav-link {
+        padding: 7px 21px;
+        font-weight: 500;
+    }
+
+    .member_main h5 {
+        font-size: 17px;
+    }
+
+    .member_main h6 {
+        font-size: 19px;
+    }
+
+    .member_main p {
+        font-size: 12px;
+        margin-bottom: 12px;
+        width: auto;
+    }
+
+    .member_main .banner_btn span {
+        display: none;
+    }
+
+    .popular_demand {
+        padding: 20px 20px;
+    }
+
+    .popular_main {
+        display: block;
+    }
+
+    .popular_cont {
+        width: 100%;
+        border: navajowhite;
+    }
+
+    ul.popular_point li {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    ul.popular_point {
+        display: block;
+    }
+
+    .popular_cont h3 {
+        font-size: 19px;
+    }
+
+    .popular_cont p {
+        width: 90%;
+        font-size: 13px;
+    }
+
+    .popular_cont h6 {
+        font-size: 20px;
+    }
+
+    .popular_demand span {
+        font-size: 12px;
+    }
+
+    .popular_demand .banner_btn {
+        margin: 0;
+    }
+
+    .team_img {
+        height: auto;
+        width: auto;
+        margin-bottom: 40px;
+    }
+
+    .teram_main_imgsec span {
+        font-size: 18px;
+    }
+
+    .team_abs_img {
+        width: 130px;
+        height: 130px;
+        left: 0;
+    }
+
+    .team_work {
+        padding: 50px 0px;
+        overflow: hidden;
+    }
+
+    .teamwork_cnt h3 {
+        font-size: 29px;
+    }
+
+    .teamwork_cnt h6 {
+        font-size: 16px;
+    }
+
+    .teamwork_cnt p {
+        width: auto;
+        font-size: 13px;
+    }
+
+    .teamwork_cnt ul li {
+        font-size: 12px;
+        padding-left: 22px;
+    }
+
+    .teamwork_cnt ul li:before {
+        font-size: 13px;
+        width: 14px;
+        height: 14px;
+        top: 2px;
+    }
+
+    .teamwork_btn {
+        display: block;
+    }
+
+    .teamwork_btn .s_btn {
+        margin: 10px auto;
+    }
+
+    .portfolio {
+        padding: 0;
+    }
+
+    .portfolio_img {
+        height: 179px;
+        width: 129px;
+    }
+
+    .projects {
+        padding: 40px 0px;
+    }
+
+    .projects_item {
+        padding: 27px;
+        height: 290px;
+    }
+
+    .projects_img.laptop {
+        height: 122px;
+    }
+
+    .projects_img.phone img {
+        border-top-right-radius: 0px;
+        border-top-left-radius: 10px;
+    }
+
+    .projects_img.phone::before {
+        top: -7px;
+    }
+
+    .projects_img::before {
+        top: -9px;
+    }
+
+    .projects_btn {
+        display: block;
+        text-align: -webkit-center;
+    }
+
+    .projects_btn .s_btn {
+        margin-bottom: 10px;
+    }
+
+    .author_mainimg {
+        width: 100%;
+        position: unset;
+        transform: none;
+        height: auto;
+        box-shadow: -7px -6px 0px 0px var(--c2);
+    }
+
+    .author_speak_main {
+        padding: 30px 28px;
+        border-radius: 10px;
+    }
+
+    .author_speak_cnt h3 {
+        width: auto;
+        font-size: 24px;
+    }
+
+    .author_speak_cnt p {
+        width: auto;
+        font-size: 13px;
+    }
+
+    .author_speak_main:before {
+        display: none;
+    }
+
+    .author_speak_cnt {
+        margin-bottom: 40px;
+    }
+
+    .author_inner_img {
+        bottom: -10px;
+        width: 40px;
+        height: 40px;
+        right: -10px;
+    }
+
+    .faq_sect {
+        padding: 40px 0px;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-header button.accordion-button {
+        font-size: 14px;
+        line-height: 1.2;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-collapse .accordion-body {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-header .accordion-button::after {}
+
+    .faqs-sec-item .accordion-item .accordion-header .accordion-button::after {
+        font-size: 17px;
+    }
+
+    .faq_sect .row {
+        margin-bottom: 20px !important;
+    }
+
+    .faq_cont {
+        width: 93%;
+        padding: 30px 20px;
+    }
+
+    .faq_cont img {
+        margin-bottom: 20px;
+    }
+
+    .faq_cont h3 {
+        font-size: 26px;
+    }
+
+    .faq_img {
+        height: auto;
+        width: 77%;
+        margin: 0 auto;
+    }
+
+    .consulation_main {
+        padding: 40px 30px;
+    }
+
+    .consulation_main .section_title h3 {
+        font-size: 23px;
+    }
+
+    .cons_form_fld :is(input, textarea) {
+        padding: 12px 12px;
+        font-size: 11px;
+    }
+
+    .cons_form_fld textarea {
+        height: 85px;
+    }
+
+    .cons_form_fld {
+        margin-bottom: 8px;
+    }
+
+    .footer {
+        padding-top: 350px;
+    }
+
+    .footer_title {
+        font-size: 17px;
+        margin-bottom: 11px;
+    }
+
+    .footer_cnt h6 {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .footer_cnt form {
+        margin-bottom: 10px;
+    }
+
+    .footer_link {
+        margin-top: 30px;
+    }
+
+    .footer_link ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer_link {
+        margin-top: 2px;
+    }
+
+    .footer_talk h3 {
+        font-size: 50px;
+    }
+
+    .copyright_cnt {
+        display: block;
+        text-align: center;
+        padding: 14px 0;
+    }
+
+    .copyright_cnt p {
+        font-size: 11px;
+    }
+
+    .copyright_anchr ul {
+        justify-content: center;
+        margin-top: 6px;
+    }
+
+    .inner_banner {
+        min-height: auto;
+        padding: 90px 0px 40px;
+    }
+
+    .inner_cont.text-center h3 {
+        font-size: 30px;
+    }
+
+    .sub_inner_banner {
+        padding: 40px 0px;
+    }
+
+    .sub_inner_cont h3 {
+        font-size: 27px;
+    }
+
+    .sub_inner_cont p {
+        font-size: 13px;
+    }
+
+    .sub_inner_img {
+        height: auto;
+        padding: 10px;
+        margin: 17px 0px;
+    }
+
+    .inner_cont h3 {
+        font-size: 26px;
+    }
+
+    .inner_cont p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .main_ban_form {
+        width: 95%;
+        padding: 20px 19px;
+    }
+
+    .main_ban_form h3 {
+        font-size: 25px;
+    }
+
+    .main_ban_form h4 {
+        font-size: 14px;
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
+    .main_ban_form::before {
+        height: 15%;
+        top: 11px;
+        border-radius: 10px;
+    }
+
+    .form_field :is(input, textarea) {
+        font-size: 14px;
+        padding: 11px 9px;
+    }
+
+    .inner_banner .form_field textarea {
+        height: 90px;
+    }
+
+    .inner_cont {
+        margin-bottom: 40px;
+    }
+
+    .sub_inner_cont h4 {
+        font-size: 18px;
+    }
+
+    .sub_inner_cont ul li {
+        font-size: 13px;
+    }
+
+    .privacy {
+        padding: 30px 0px;
+    }
+
+    .policy_content {
+        padding: 30px 25px;
+        width: 100%;
+    }
+
+    .policy_content h1 {
+        font-size: 30px;
+    }
+
+    .policy_content h4 {
+        font-size: 18px;
+    }
+
+    .policy_content p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .policy_content ul li,
+    .terms_content ul li {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .policy_content ul,
+    .terms_content ul {
+        padding: 0;
+    }
+
+    .policy_content h5 {
+        font-size: 16px;
+    }
+
+    .popup_form .main_ban_form {
+        width: 90%;
+    }
+
+    .form_close {
+        top: -10px;
+        right: 10px;
+    }
+
+    .contact_title h3 {
+        font-size: 39px;
+    }
+
+    .contact_title p {
+        font-size: 16px;
+    }
+
+    .contact_form_title {
+        padding: 15px 0px;
+        font-size: 20px;
+    }
+
+    .cotact_form_main {
+        padding: 5px 24px 20px;
+        margin-bottom: 10px;
+    }
+
+    .contact_info_item {
+        width: 100%;
+    }
+
+    .open_days p {
+        font-size: 16px;
+    }
+
+    .open_days {
+        display: block;
+    }
+
+    .contact_map {
+        margin-top: 40px;
+        height: 200px;
+    }
+
+    .contact_section {
+        padding: 40px 0px;
+    }
+}
+
+@media only screen and (min-width: 520px) and (max-width: 767px) {
+    header.header {
+        display: none;
+    }
+
+    .responsive_menu {
+        display: block;
+    }
+
+    .banner_cont h6 {
+        font-size: 21px;
+    }
+
+    .banner_cont h3 {
+        font-size: 43px;
+    }
+
+    .banner_cont p {
+        font-size: 16px;
+    }
+
+    .home_banner {
+        min-height: auto;
+        padding: 110px 0px 40px;
+    }
+
+    .home_banner::before {
+        top: 3%;
+        right: 0;
+        left: auto;
+    }
+
+    .banner_btn {}
+
+    .banner_btn .s_btn {
+        margin-bottom: 10px;
+    }
+
+    .banner_cont {
+        margin-bottom: 50px;
+    }
+
+    .form_title h3 {
+        font-size: 41px;
+    }
+
+    .baner_form {
+        padding: 48px 43px;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .banner_img_item {
+        width: 207px;
+    }
+
+    .banner_tab_title h3 {
+        width: auto;
+        font-size: 32px;
+    }
+
+    .banner_tabs .nav {
+        gap: 10px;
+    }
+
+    .banner_tabs .nav-pills .nav-link {
+        font-size: 13px;
+        font-weight: 400;
+        padding: 8px 23px;
+    }
+
+    .banner_para p {
+        font-size: 13px;
+    }
+
+    .banner_para {
+        width: 97%;
+        margin-top: 10px;
+    }
+
+    .banner_tabs .nav::before {
+        right: 0%;
+        top: -241%;
+    }
+
+    .innovative {
+        padding: 20px 0px;
+    }
+
+    .section_title h3 {
+        font-size: 31px;
+    }
+
+    .section_title h6 {
+        font-size: 18px;
+    }
+
+    .section_title p {
+        font-size: 15px;
+    }
+
+    .innovative::after {
+        top: -30px;
+        left: 20px;
+    }
+
+    .innovative_card {
+        padding: 40px 68px;
+        margin-bottom: 0px;
+    }
+
+    .innovative_card h4 {
+        width: auto;
+        font-size: 30px;
+    }
+
+    .innovative_card p {
+        font-size: 13px;
+    }
+
+    .line_center::before {
+        display: none;
+    }
+
+    .inv_maincard:before {
+        display: none;
+    }
+
+    .inv_maincard {
+        border: 1px solid var(--c1);
+        width: 80%;
+        margin: 0 auto 13px;
+    }
+
+    .themebtn {
+        font-size: 13px;
+        padding: 10px 26px;
+    }
+
+    .s_btn::before {
+        border: 2px solid #000;
+    }
+
+    .book_title h3 {
+        font-size: 31px;
+    }
+
+    .book_title h5 {
+        font-size: 15px;
+    }
+
+    .book_img {
+        width: 84%;
+        height: auto;
+        position: relative;
+        transform: none;
+        top: auto;
+        right: auto;
+        margin: 0 auto;
+    }
+
+    .book_service {
+        width: 100%;
+    }
+
+    .book_cont span {
+        top: -5px;
+    }
+
+    .book_cont h4 {
+        margin-bottom: 4px;
+    }
+
+    .book_cont p {
+        font-size: 13px;
+    }
+
+    .book_img:after {
+        width: 107%;
+        height: 107%;
+    }
+
+    .our_books .banner_btn {
+        margin-top: 0;
+        margin-bottom: 50px;
+    }
+
+    section.our_pricing {
+        padding: 60px 0px;
+    }
+
+    .our_books:before {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .join_top h3 {
+        font-size: 70px;
+        margin-top: 20px;
+    }
+
+    .join_top h4 {
+        font-size: 35px;
+        margin-bottom: 20px;
+    }
+
+    .top_div h3 {
+        font-size: 21px;
+    }
+
+    .top_div p {
+        font-size: 14px;
+        width: auto;
+    }
+
+    .member_main h4 {
+        font-size: 31px;
+    }
+
+    .member_main {
+        padding: 30px 29px;
+        width: auto;
+        margin-top: 10px;
+    }
+
+    .member_main .nav-pills .nav-link {
+        padding: 7px 21px;
+        font-weight: 500;
+    }
+
+    .member_main h5 {
+        font-size: 19px;
+    }
+
+    .member_main h6 {
+        font-size: 21px;
+    }
+
+    .member_main p {
+        font-size: 14px;
+        margin-bottom: 12px;
+        width: auto;
+    }
+
+    .member_main .banner_btn span {
+        display: none;
+    }
+
+    .popular_demand {
+        padding: 20px 20px;
+        margin-top: 70px;
+    }
+
+    .popular_main {
+        display: block;
+    }
+
+    .popular_cont {
+        width: 100%;
+        border: navajowhite;
+    }
+
+    ul.popular_point li {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    ul.popular_point {
+        display: block;
+    }
+
+    .popular_cont h3 {
+        font-size: 29px;
+    }
+
+    .popular_cont p {
+        width: 90%;
+        font-size: 15px;
+    }
+
+    .popular_cont h6 {
+        font-size: 30px;
+    }
+
+    .popular_demand span {
+        font-size: 12px;
+    }
+
+    .popular_demand .banner_btn {
+        margin: 0;
+        justify-content: center;
+    }
+
+    .team_img {
+        height: auto;
+        width: 90%;
+        margin-bottom: 40px;
+    }
+
+    .teram_main_imgsec span {
+        font-size: 18px;
+    }
+
+    .team_abs_img {
+        width: 150px;
+        height: 150px;
+        left: 0;
+    }
+
+    .team_work {
+        padding: 50px 0px;
+        overflow: hidden;
+    }
+
+    .teamwork_cnt h3 {
+        font-size: 32px;
+    }
+
+    .teamwork_cnt h6 {
+        font-size: 18px;
+    }
+
+    .teamwork_cnt p {
+        width: auto;
+        font-size: 14px;
+    }
+
+    .teamwork_cnt ul li {
+        font-size: 14px;
+        padding-left: 24px;
+    }
+
+    .teamwork_cnt ul li:before {
+        font-size: 15px;
+        width: 16px;
+        height: 16px;
+        top: 2px;
+    }
+
+    .teamwork_btn {
+        display: block;
+    }
+
+    .teamwork_btn .s_btn {
+        margin: 10px auto;
+    }
+
+    .portfolio {
+        padding: 0;
+    }
+
+    .portfolio_img {
+        height: 179px;
+        width: 129px;
+    }
+
+    .projects {
+        padding: 40px 0px;
+    }
+
+    .projects_item {
+        padding: 57px;
+        height: 420px;
+    }
+
+    .projects_img.laptop {
+        height: 208px;
+    }
+
+    .projects_img.phone img {
+        border-top-right-radius: 0px;
+        border-top-left-radius: 10px;
+    }
+
+    .projects_img.phone::before {
+        top: -7px;
+    }
+
+    .projects_img::before {
+        top: -9px;
+    }
+
+    .projects_btn {
+        display: block;
+        text-align: -webkit-center;
+    }
+
+    .projects_btn .s_btn {
+        margin-bottom: 10px;
+    }
+
+    .author_mainimg {
+        width: 100%;
+        position: unset;
+        transform: none;
+        height: auto;
+        box-shadow: -7px -6px 0px 0px var(--c2);
+    }
+
+    .author_speak_main {
+        padding: 50px 48px;
+        border-radius: 10px;
+    }
+
+    .author_speak_cnt h3 {
+        width: auto;
+        font-size: 28px;
+    }
+
+    .author_speak_cnt p {
+        width: auto;
+        font-size: 14px;
+    }
+
+    .author_speak_main:before {
+        display: none;
+    }
+
+    .author_speak_cnt {
+        margin-bottom: 40px;
+    }
+
+    .author_inner_img {
+        bottom: -10px;
+        width: 50px;
+        height: 50px;
+        right: -10px;
+    }
+
+    .faq_sect {
+        padding: 40px 0px;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-header button.accordion-button {
+        font-size: 16px;
+        line-height: 1.2;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-collapse .accordion-body {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-header .accordion-button::after {}
+
+    .faqs-sec-item .accordion-item .accordion-header .accordion-button::after {
+        font-size: 21px;
+    }
+
+    .faq_sect .row {
+        margin-bottom: 20px !important;
+    }
+
+    .faq_cont {
+        width: 88%;
+        padding: 60px 20px;
+    }
+
+    .faq_cont img {
+        margin-bottom: 20px;
+    }
+
+    .faq_cont h3 {
+        font-size: 26px;
+    }
+
+    .faq_img {
+        height: auto;
+        width: 77%;
+        margin: 0 auto;
+    }
+
+    .consulation_main {
+        padding: 80px 53px;
+    }
+
+    .consulation_main .section_title h3 {
+        font-size: 29px;
+    }
+
+    .cons_form_fld :is(input, textarea) {
+        padding: 15px 13px;
+        font-size: 13px;
+    }
+
+    .cons_form_fld textarea {
+        height: 85px;
+    }
+
+    .cons_form_fld {
+        margin-bottom: 8px;
+    }
+
+    .footer {
+        padding-top: 350px;
+    }
+
+    .footer_title {
+        font-size: 21px;
+        margin-bottom: 18px;
+    }
+
+    .footer_cnt h6 {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .footer_cnt form {
+        margin-bottom: 10px;
+    }
+
+    .footer_link {
+        margin-top: 30px;
+    }
+
+    .footer_link ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer_link {
+        margin-top: 14px;
+    }
+
+    .footer_talk h3 {
+        font-size: 70px;
+    }
+
+    .copyright_cnt {
+        display: block;
+        text-align: center;
+        padding: 14px 0;
+    }
+
+    .copyright_cnt p {
+        font-size: 14px;
+    }
+
+    .copyright_anchr ul {
+        justify-content: center;
+        margin-top: 6px;
+    }
+
+    .inner_banner {
+        min-height: auto;
+        padding: 120px 0px 40px;
+    }
+
+    .inner_cont.text-center h3 {
+        font-size: 43px;
+    }
+
+    .sub_inner_banner {
+        padding: 60px 0px;
+    }
+
+    .sub_inner_cont h3 {
+        font-size: 33px;
+    }
+
+    .sub_inner_cont p {
+        font-size: 15px;
+    }
+
+    .sub_inner_img {
+        height: auto;
+        padding: 15px;
+        margin: 14px 0px;
+    }
+
+    .inner_cont h3 {
+        font-size: 32px;
+    }
+
+    .inner_cont p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .main_ban_form {
+        width: 78%;
+        padding: 20px 19px;
+    }
+
+    .main_ban_form h3 {
+        font-size: 32px;
+    }
+
+    .main_ban_form h4 {
+        font-size: 15px;
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
+    .main_ban_form::before {
+        height: 17%;
+        top: 11px;
+        border-radius: 10px;
+    }
+
+    .form_field :is(input, textarea) {
+        font-size: 15px;
+        padding: 13px 9px;
+    }
+
+    .inner_banner .form_field textarea {
+        height: 90px;
+    }
+
+    .inner_cont {
+        margin-bottom: 40px;
+    }
+
+    .sub_inner_cont h4 {
+        font-size: 18px;
+    }
+
+    .sub_inner_cont ul li {
+        font-size: 13px;
+    }
+
+    .privacy {
+        padding: 50px 0px;
+    }
+
+    .policy_content {
+        padding: 50px 45px;
+        width: 100%;
+    }
+
+    .policy_content h1 {
+        font-size: 40px;
+    }
+
+    .policy_content h4 {
+        font-size: 21px;
+    }
+
+    .policy_content p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .policy_content ul li,
+    .terms_content ul li {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .policy_content ul,
+    .terms_content ul {
+        padding: 0;
+    }
+
+    .policy_content h5 {
+        font-size: 20px;
+    }
+
+    .popup_form .main_ban_form {
+        width: 76%;
+    }
+
+    .form_close {
+        top: -10px;
+        right: 10px;
+    }
+
+    .contact_title h3 {
+        font-size: 50px;
+    }
+
+    .contact_title p {
+        font-size: 19px;
+    }
+
+    .contact_form_title {
+        padding: 21px 0px;
+        font-size: 26px;
+    }
+
+    .cotact_form_main {
+        padding: 8px 44px 24px;
+        margin-bottom: 30px;
+    }
+
+    .contact_info_item {
+        width: 100%;
+    }
+
+    .open_days p {
+        font-size: 16px;
+    }
+
+    .open_days {}
+
+    .contact_map {
+        margin-top: 40px;
+        height: 200px;
+    }
+
+    .contact_section {
+        padding: 40px 0px;
+    }
+
+    .responsive_logo img {
+        width: 160px;
+    }
+
+    .open_menu {
+        font-size: 36px;
+    }
+
+    .menu_logo {
+        padding: 6px 16px;
+    }
+
+    .inner_cont h6 {
+        font-size: 18px;
+    }
+
+    .projects_img.phone {
+        height: 288px;
+    }
+
+    .contact_info {
+        margin-bottom: 30px;
+    }
+
+    .open_days span {
+        font-size: 15px;
+    }
+
+    .open_days p {
+        font-size: 15px;
+    }
+
+    .side_menu {
+        width: 65%;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .top_bar p {
+        font-size: 10px;
+    }
+
+    .top_info a {
+        font-size: 12px;
+    }
+
+    .top_info a::before {
+        top: 4px;
+    }
+
+    ul.header-main__nav {
+        gap: 10px;
+    }
+
+    ul.header-main__nav li a {
+        font-size: 11px;
+    }
+
+    a.header__logo img {
+        width: 100px;
+    }
+
+    .header-main .themebtn {
+        font-size: 10px;
+        padding: 6px 12px;
+        border-radius: 5px;
+    }
+
+    .header-main {
+        padding: 15px 0px;
+    }
+
+    .s_btn::before {
+        border: 2px solid #000;
+    }
+
+    .banner_cont h6 {
+        font-size: 17px;
+    }
+
+    .banner_cont h3 {
+        font-size: 28px;
+    }
+
+    .banner_cont p {
+        font-size: 13px;
+    }
+
+    .form_title h3 {
+        font-size: 28px;
+    }
+
+    .baner_form {
+        padding: 20px 19px;
+    }
+
+    .banner_form_field :is(input, textarea) {
+        padding: 10px 10px;
+        font-size: 12px;
+    }
+
+    .banner_form_btn button {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .themebtn {
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+
+    .banner_img_item {
+        width: 250px;
+    }
+
+    .banner_img_item {
+        margin: 0px 4px;
+    }
+
+    .banner_tab_title h3 {
+        font-size: 28px;
+        width: auto;
+    }
+
+    .banner_tabs .nav-pills .nav-link {
+        font-size: 15px;
+    }
+
+    .banner_para p {
+        font-size: 15px;
+    }
+
+    .home_banner {
+        padding-bottom: 50px;
+    }
+
+    .innovative {
+        padding: 40px 0px;
+    }
+
+    .section_title h3 {
+        font-size: 31px;
+    }
+
+    .innovative_card {
+        padding: 30px 10px;
+    }
+
+    .innovative_card h4 {
+        margin: 10px 0px;
+        font-size: 19px;
+        width: auto;
+    }
+
+    .innovative_icon {
+        width: 60px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .innovative_card p {
+        font-size: 13px;
+    }
+
+    .book_img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .book_title h3 {
+        font-size: 23px;
+    }
+
+    .book_title h5 {
+        font-size: 14px;
+    }
+
+    .book_cont h4 {
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+
+    .book_cont span {
+        font-size: 16px;
+        right: 0;
+        top: -2px;
+    }
+
+    .book_cont p {
+        font-size: 10px;
+    }
+
+    .our_books {
+        padding: 30px 0px;
+    }
+
+    .our_books .banner_btn {
+        margin-top: 0px;
+    }
+
+    .book_service {
+        margin-bottom: 14px;
+    }
+
+    .book_title {
+        margin-bottom: 22px !important;
+    }
+
+    section.our_pricing {
+        padding: 50px 0px;
+    }
+
+    .join_top h3 {
+        font-size: 55px;
+        margin-top: 21px;
+    }
+
+    .join_top h4 {
+        font-size: 27px;
+    }
+
+    .top_div h3 {
+        font-size: 17px;
+    }
+
+    .top_div p {
+        font-size: 12px;
+        width: auto;
+    }
+
+    .member_main {
+        width: auto;
+        padding: 23px 15px;
+    }
+
+    .member_main p {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .popular_demand {
+        width: auto;
+        margin-top: 70px;
+        padding: 13px 9px;
+    }
+
+    .popular_main {
+        gap: 24px;
+    }
+
+    ul.popular_point {
+        width: 80%;
+    }
+
+    .popular_cont {
+        width: 50%;
+    }
+
+    .popular_cont h3 {
+        font-size: 20px;
+    }
+
+    .popular_cont p {
+        font-size: 12px;
+    }
+
+    ul.popular_point li {
+        font-size: 14px;
+    }
+
+    .team_work {
+        padding: 70px 0px;
+    }
+
+    .teamwork_cnt h3 {
+        font-size: 32px;
+    }
+
+    .teamwork_cnt p {
+        width: auto;
+        font-size: 13px;
+    }
+
+    .teamwork_cnt h6 {
+        font-size: 16px;
+    }
+
+    .teram_main_imgsec span {
+        font-size: 16px;
+        padding: 11px 18px;
+        line-height: 1;
+    }
+
+    .team_img {
+        height: 300px;
+    }
+
+    .team_abs_img {
+        width: 120px;
+        height: 120px;
+        left: -24px;
+    }
+
+    .teamwork_cnt ul li {
+        font-size: 12px;
+    }
+
+    .portfolio {
+        padding: 50px 0px 0;
+    }
+
+    .portfolio .col-md-6 {
+        width: 65%;
+    }
+
+    .portfolio .section_title p {
+        font-size: 12px;
+    }
+
+    .portfolio_img {
+        width: 200px;
+        height: 276px;
+    }
+
+    .projects {
+        padding: 80px 0px 80px;
+    }
+
+    .projects_item {
+        height: 300px;
+        padding: 42px;
+    }
+
+    .projects_img.laptop {
+        height: 143px;
+    }
+
+    .projects_img::before {
+        top: -10px;
+    }
+
+    .projects_cont h4 {
+        font-size: 23px;
+    }
+
+    .projects_cont p {
+        font-size: 13px;
+    }
+
+    .projects_img.phone::before {
+        top: -6px;
+    }
+
+    .projects_img.phone img {
+        border-top-right-radius: 9px;
+        border-top-left-radius: 9px;
+    }
+
+    ::before {}
+
+    .author_speak_main:before {
+        display: none;
+    }
+
+    .author_speak_cnt h3 {
+        font-size: 27px;
+    }
+
+    .author_speak_cnt p {
+        font-size: 13px;
+    }
+
+    .author_speak_main {
+        padding: 30px 21px;
+    }
+
+    .author_mainimg {
+        width: 240px;
+        height: 290px;
+        box-shadow: -7px -5px 0px 0px var(--c2);
+    }
+
+    .author_inner_img {
+        width: 50px;
+        height: 50px;
+        bottom: -19px;
+    }
+
+    .faq_sect {
+        padding: 60px 0px;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-header button.accordion-button {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-collapse .accordion-body {
+        font-size: 14px;
+    }
+
+    .faq_cont h3 {
+        font-size: 18px;
+    }
+
+    .faq_cont {
+        padding: 40px 30px;
+        width: 87%;
+    }
+
+    .faq_cont img {
+        margin-bottom: 18px;
+    }
+
+    .faq_img {
+        width: 100%;
+        height: auto;
+    }
+
+    .consulation_main {
+        padding: 43px 65px;
+    }
+
+    .cons_form_fld :is(input, textarea) {
+        padding: 13px 10px;
+        font-size: 13px;
+    }
+
+    .cons_form_fld {
+        margin-bottom: 10px;
+    }
+
+    .footer_title {
+        font-size: 14px;
+    }
+
+    .footer_talk h3 {
+        font-size: 42px;
+    }
+
+    .inner_cont.text-center h3 {
+        font-size: 51px;
+    }
+
+    .policy_content h1 {
+        font-size: 40px;
+    }
+
+    .policy_content h4 {
+        font-size: 20px;
+    }
+
+    .policy_content p {
+        font-size: 14px;
+    }
+
+    .policy_content ul li,
+    .terms_content ul li {
+        font-size: 14px;
+    }
+
+    .inner_cont h3 {
+        font-size: 30px;
+    }
+
+    .inner_cont h6 {
+        font-size: 17px;
+    }
+
+    .inner_cont p {
+        font-size: 13px;
+    }
+
+    .main_ban_form {
+        width: 100%;
+        padding: 23px 15px;
+    }
+
+    .main_ban_form h3 {
+        font-size: 29px;
+    }
+
+    .main_ban_form h4 {
+        margin: 0;
+        margin-bottom: 18px;
+        font-size: 17px;
+    }
+
+    .main_ban_form::before {
+        top: 2%;
+        height: 16%;
+    }
+
+    .sub_inner_cont h3 {
+        font-size: 26px;
+    }
+
+    .sub_inner_cont ul li {
+        font-size: 14px;
+    }
+
+    .sub_inner_banner {
+        padding: 50px 0px;
+    }
+
+    .sub_inner_cont p {
+        font-size: 13px;
+    }
+
+    .sub_inner_img {
+        height: 270px;
+        padding: 13px;
+    }
+
+    .sub_inner_cont h4 {
+        font-size: 20px;
+    }
+
+    .popup_form .main_ban_form {
+        width: 45%;
+    }
+
+    .contact_title h3 {
+        font-size: 50px;
+    }
+
+    .contact_title p {
+        font-size: 17px;
+    }
+
+    .cotact_form_main {
+        padding: 5px 21px 30px;
+    }
+
+    .contact_form_title {
+        padding: 13px 0px;
+        font-size: 20px;
+    }
+
+    .contact_info_item {
+        width: 100%;
+    }
+
+    .open_days span {
+        font-size: 10px;
+    }
+
+    .open_days p {
+        font-size: 9px;
+    }
+
+    .contact_map {
+        margin-top: 40px;
+        height: 300px;
+    }
+
+    .home_banner::before {
+        top: -20px;
+        left: -10px;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1366px) {
+
+    .top_bar p {
+        font-size: 12px;
+    }
+
+    .top_info a {
+        font-size: 14px;
+    }
+
+    .top_info a::before {
+        top: 6px;
+    }
+
+    ul.header-main__nav {
+        gap: 20px;
+    }
+
+    ul.header-main__nav li a {
+        font-size: 13px;
+    }
+
+    a.header__logo img {
+        width: 150px;
+    }
+
+    .header-main .themebtn {
+        font-size: 12px;
+        padding: 8px 16px;
+        border-radius: 5px;
+    }
+
+    .header-main {
+        padding: 24px 0px;
+    }
+
+    .s_btn::before {
+        border: 2px solid #000;
+    }
+
+    .banner_cont h6 {
+        font-size: 19px;
+    }
+
+    .banner_cont h3 {
+        font-size: 38px;
+    }
+
+    .banner_cont p {
+        font-size: 13px;
+    }
+
+    .form_title h3 {
+        font-size: 42px;
+    }
+
+    .baner_form {
+        padding: 40px 38px;
+    }
+
+    .banner_form_field :is(input, textarea) {
+        padding: 10px 10px;
+        font-size: 12px;
+    }
+
+    .banner_form_btn button {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .themebtn {
+        font-size: 13px;
+        padding: 10px 30px;
+    }
+
+    .banner_img_item {
+        width: 250px;
+    }
+
+    .banner_img_item {
+        margin: 0px 4px;
+    }
+
+    .banner_tab_title h3 {
+        font-size: 35px;
+        width: auto;
+    }
+
+    .banner_tabs .nav-pills .nav-link {
+        font-size: 15px;
+    }
+
+    .banner_para p {
+        font-size: 17px;
+    }
+
+    .home_banner {
+        padding-bottom: 50px;
+    }
+
+    .innovative {
+        padding: 40px 0px;
+    }
+
+    .section_title h3 {
+        font-size: 38px;
+    }
+
+    .innovative_card {
+        padding: 30px 10px;
+    }
+
+    .innovative_card h4 {
+        margin: 10px 0px;
+        font-size: 21px;
+        width: auto;
+    }
+
+    .innovative_icon {
+        width: 80px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .innovative_card p {
+        font-size: 15px;
+    }
+
+    .book_img {
+        width: 350px;
+        height: 350px;
+    }
+
+    .book_title h3 {
+        font-size: 23px;
+    }
+
+    .book_title h5 {
+        font-size: 14px;
+    }
+
+    .book_cont h4 {
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+
+    .book_cont span {
+        font-size: 16px;
+        right: 0;
+        top: -2px;
+    }
+
+    .book_cont p {
+        font-size: 10px;
+    }
+
+    .our_books {
+        padding: 30px 0px;
+    }
+
+    .our_books .banner_btn {
+        margin-top: 0px;
+    }
+
+    .book_service {
+        margin-bottom: 14px;
+    }
+
+    .book_title {
+        margin-bottom: 22px !important;
+    }
+
+    section.our_pricing {
+        padding: 50px 0px;
+    }
+
+    .join_top h3 {
+        font-size: 55px;
+        margin-top: 21px;
+    }
+
+    .join_top h4 {
+        font-size: 27px;
+    }
+
+    .top_div h3 {
+        font-size: 17px;
+    }
+
+    .top_div p {
+        font-size: 12px;
+        width: auto;
+    }
+
+    .member_main {
+        width: auto;
+        padding: 23px 15px;
+    }
+
+    .member_main p {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .popular_demand {
+        width: auto;
+        margin-top: 70px;
+        padding: 13px 9px;
+    }
+
+    .popular_main {
+        gap: 24px;
+    }
+
+    ul.popular_point {
+        width: 80%;
+    }
+
+    .popular_cont {
+        width: 50%;
+    }
+
+    .popular_cont h3 {
+        font-size: 20px;
+    }
+
+    .popular_cont p {
+        font-size: 12px;
+    }
+
+    ul.popular_point li {
+        font-size: 14px;
+    }
+
+    .team_work {
+        padding: 70px 0px;
+    }
+
+    .teamwork_cnt h3 {
+        font-size: 32px;
+    }
+
+    .teamwork_cnt p {
+        width: auto;
+        font-size: 13px;
+    }
+
+    .teamwork_cnt h6 {
+        font-size: 16px;
+    }
+
+    .teram_main_imgsec span {
+        font-size: 16px;
+        padding: 11px 18px;
+        line-height: 1;
+    }
+
+    .team_img {
+        height: 300px;
+    }
+
+    .team_abs_img {
+        width: 120px;
+        height: 120px;
+        left: -24px;
+    }
+
+    .teamwork_cnt ul li {
+        font-size: 12px;
+    }
+
+    .portfolio {
+        padding: 50px 0px 0;
+    }
+
+    .portfolio .col-md-6 {
+        width: 65%;
+    }
+
+    .portfolio .section_title p {
+        font-size: 12px;
+    }
+
+    .portfolio_img {
+        width: 200px;
+        height: 276px;
+    }
+
+    .projects {
+        padding: 80px 0px 80px;
+    }
+
+    .projects_item {
+        height: 300px;
+        padding: 42px;
+    }
+
+    .projects_img.laptop {
+        height: 143px;
+    }
+
+    .projects_img::before {
+        top: -10px;
+    }
+
+    .projects_cont h4 {
+        font-size: 23px;
+    }
+
+    .projects_cont p {
+        font-size: 13px;
+    }
+
+    .projects_img.phone::before {
+        top: -6px;
+    }
+
+    .projects_img.phone img {
+        border-top-right-radius: 9px;
+        border-top-left-radius: 9px;
+    }
+
+    ::before {}
+
+    .author_speak_main:before {
+        display: none;
+    }
+
+    .author_speak_cnt h3 {
+        font-size: 27px;
+    }
+
+    .author_speak_cnt p {
+        font-size: 13px;
+    }
+
+    .author_speak_main {
+        padding: 30px 21px;
+    }
+
+    .author_mainimg {
+        width: 240px;
+        height: 290px;
+        box-shadow: -7px -5px 0px 0px var(--c2);
+    }
+
+    .author_inner_img {
+        width: 50px;
+        height: 50px;
+        bottom: -19px;
+    }
+
+    .faq_sect {
+        padding: 60px 0px;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-header button.accordion-button {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    .faqs-sec-item .accordion-item .accordion-collapse .accordion-body {
+        font-size: 14px;
+    }
+
+    .faq_cont h3 {
+        font-size: 18px;
+    }
+
+    .faq_cont {
+        padding: 40px 30px;
+        width: 87%;
+    }
+
+    .faq_cont img {
+        margin-bottom: 18px;
+    }
+
+    .faq_img {
+        width: 100%;
+        height: auto;
+    }
+
+    .consulation_main {
+        padding: 43px 65px;
+    }
+
+    .cons_form_fld :is(input, textarea) {
+        padding: 13px 10px;
+        font-size: 13px;
+    }
+
+    .cons_form_fld {
+        margin-bottom: 10px;
+    }
+
+    .footer_title {
+        font-size: 14px;
+    }
+
+    .footer_talk h3 {
+        font-size: 42px;
+    }
+
+    .inner_cont.text-center h3 {
+        font-size: 51px;
+    }
+
+    .policy_content h1 {
+        font-size: 40px;
+    }
+
+    .policy_content h4 {
+        font-size: 20px;
+    }
+
+    .policy_content p {
+        font-size: 14px;
+    }
+
+    .policy_content ul li,
+    .terms_content ul li {
+        font-size: 14px;
+    }
+
+    .inner_cont h3 {
+        font-size: 30px;
+    }
+
+    .inner_cont h6 {
+        font-size: 17px;
+    }
+
+    .inner_cont p {
+        font-size: 13px;
+    }
+
+    .main_ban_form {
+        width: 100%;
+        padding: 23px 15px;
+    }
+
+    .main_ban_form h3 {
+        font-size: 29px;
+    }
+
+    .main_ban_form h4 {
+        margin: 0;
+        margin-bottom: 18px;
+        font-size: 17px;
+    }
+
+    .main_ban_form::before {
+        top: 2%;
+        height: 16%;
+    }
+
+    .sub_inner_cont h3 {
+        font-size: 26px;
+    }
+
+    .sub_inner_cont ul li {
+        font-size: 14px;
+    }
+
+    .sub_inner_banner {
+        padding: 50px 0px;
+    }
+
+    .sub_inner_cont p {
+        font-size: 13px;
+    }
+
+    .sub_inner_img {
+        height: 270px;
+        padding: 13px;
+    }
+
+    .sub_inner_cont h4 {
+        font-size: 20px;
+    }
+
+    .popup_form .main_ban_form {
+        width: 45%;
+    }
+
+    .contact_title h3 {
+        font-size: 50px;
+    }
+
+    .contact_title p {
+        font-size: 17px;
+    }
+
+    .cotact_form_main {
+        padding: 5px 21px 30px;
+    }
+
+    .contact_form_title {
+        padding: 13px 0px;
+        font-size: 20px;
+    }
+
+    .contact_info_item {
+        width: 100%;
+    }
+
+    .open_days span {
+        font-size: 10px;
+    }
+
+    .open_days p {
+        font-size: 9px;
+    }
+
+    .contact_map {
+        margin-top: 40px;
+        height: 300px;
+    }
+
+    .home_banner::before {
+        top: -20px;
+        left: -10px;
+    }
+}
